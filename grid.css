@@ -1,0 +1,31 @@
+.grid-container {
+  display: grid;
+  /* Definimos 3 columnas y 3 filas */
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  
+  /* Dibujamos el mapa del sitio */
+  grid-template-areas: 
+    "header header header"
+    "content content sidebar"
+    "footer footer footer";
+    
+  gap: 15px; /* Espaciado entre bloques */
+  height: 100vh; /* Para que ocupe toda la pantalla */
+}
+
+/* Asignamos cada clase a su área correspondiente */
+.header  { grid-area: header; background: #ffadad; }
+.content { grid-area: content; background: #ffd6a5; }
+.sidebar { grid-area: sidebar; background: #fdffb6; }
+.footer  { grid-area: footer; background: #caffbf; }
+
+
+
+
+.galeria {
+  display: grid;
+  /* "Crea columnas de mínimo 250px, y si sobran, repártelas" */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
