@@ -1,0 +1,91 @@
+:root {
+  --cream: #f2ebe3;
+  --gold: #e3b33e;
+  --dark-gray: #6c7289;
+  --white: #ffffff;
+}
+
+body {
+  background-color: #a4c3b2; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.product-card {
+  display: flex;
+  background-color: var(--white);
+  max-width: 600px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 10px 10px 20px rgba(0,0,0,0.1);
+}
+
+.card-image {
+  flex: 1;
+  background-image: url('tu-imagen-perfume.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.card-content {
+  flex: 1;
+  padding: 35px;
+  background-color: var(--cream);
+}
+
+.category {
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 5px;
+  margin-bottom: 15px;
+}
+
+.title {
+  font-family: 'Fraunces', serif; 
+  font-size: 32px;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: var(--dark-gray);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.current-price {
+  color: var(--gold);
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.cart-btn {
+  width: 100%;
+  background-color: var(--gold);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+  .product-card {
+    flex-direction: column; 
+    margin: 20px;
+  }
+  
+  .card-image {
+    height: 240px; 
+  }
+}
